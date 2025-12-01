@@ -17,9 +17,8 @@ class HiloA extends Thread {
     @Override
     public void run() {
         try {
-            cadenaEnviada = MENSAJE;
-            System.out.println("Hilo A envia : " + cadenaEnviada );
-            cadenaRecibida = inter.exchange(cadenaEnviada);
+            System.out.println("Hilo A envia : " + MENSAJE );
+            cadenaRecibida = inter.exchange(MENSAJE);
             System.out.println("Hilo A ha recibido " + cadenaRecibida);
         } catch (InterruptedException e) {
         }

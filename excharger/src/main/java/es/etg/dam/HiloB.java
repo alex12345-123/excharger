@@ -1,3 +1,4 @@
+
 package es.etg.dam;
 
 import java.util.concurrent.Exchanger;
@@ -16,9 +17,8 @@ class HiloB extends Thread {
     @Override
     public void run() {
         try {
-            cadenaEnviada = MENSAJE;
-            System.out.println("Hilo B envia: " + cadenaEnviada); 
-            cadenaRecibida = inter.exchange(cadenaEnviada);
+            System.out.println("Hilo B envia: " + MENSAJE); 
+            cadenaRecibida = inter.exchange(MENSAJE);
             System.out.println("Hilo B recibe: " + cadenaRecibida);
         } catch (InterruptedException e) {
         }
